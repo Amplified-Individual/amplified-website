@@ -1,0 +1,101 @@
+[
+  {
+    "id": "michael-spence",
+    "name": "A. Michael Spence",
+    "affiliation": "",
+    "role": "Nobel Laureate in Economics · 2001",
+    "status": "coming-soon",
+    "url": null,
+    "photo": "assets/home/michael-spence.png",
+    "quote": {
+      "en": "travelling all over the world",
+      "zh": "",
+      "prompt": {
+        "en": "However good AI becomes, we should still…",
+        "zh": ""
+      }
+    },
+    "question": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  {
+    "id": "jason-woodard",
+    "name": "C. Jason Woodard",
+    "affiliation": "HKU School of Innovation",
+    "role": "Professor & Co-Director",
+    "status": "live",
+    "url": "jason.html",
+    "teacherUrl": "jason.html#teacher",
+    "photo": "assets/home/jason-color.jpg",
+    "quote": {
+      "en": "their unique way of seeing the world",
+      "zh": ""
+    },
+    "question": {
+      "en": "AI can build a prototype. What should students learn?",
+      "zh": ""
+    }
+  },
+  {
+    "id": "alan-maccharles",
+    "name": "Alan MacCharles",
+    "affiliation": "Duke Kunshan University",
+    "role": "Senior Director, Executive Education",
+    "status": "coming-soon",
+    "url": null,
+    "photo": "assets/home/alan-color.jpg",
+    "question": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  {
+    "id": "lola-woetzel",
+    "name": "Lola Woetzel",
+    "affiliation": "McKinsey & Company",
+    "role": "Senior Partner Emerita",
+    "status": "coming-soon",
+    "url": null,
+    "photo": "assets/home/lola-color.jpg",
+    "question": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  {
+    "id": "james-miller",
+    "name": "James Miller",
+    "affiliation": "Duke Kunshan University",
+    "role": "Professor of Humanities",
+    "status": "coming-soon",
+    "url": null,
+    "photo": "assets/home/james-miller.png",
+    "quote": {
+      "en": "get some chips",
+      "zh": "",
+      "prompt": {
+        "en": "However good AI becomes, we should still…",
+        "zh": ""
+      }
+    },
+    "question": {
+      "en": "",
+      "zh": ""
+    }
+  },
+  {
+    "id": "yisu-zhou",
+    "name": "Yisu Zhou",
+    "affiliation": "Duke Kunshan University",
+    "role": "Interim Dean of ASLI",
+    "status": "coming-soon",
+    "url": null,
+    "photo": "assets/home/yisu-zhou.png",
+    "question": {
+      "en": "",
+      "zh": ""
+    }
+  }
+]

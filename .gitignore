@@ -1,0 +1,20 @@
+.DS_Store
+.sites-runtime/
+.sites-checkout/
+.sites-checkout-*/
+node_modules/
+*.log
+
+# Handoff: keep local credentials, private records and Site identity out of a new repository.
+.env
+.env.*
+!.env.example
+.openai/
+*.pem
+*.key
+*.p12
+*.pfx
+__pycache__/
+*.pyc
+raw-media/
+private/

@@ -1,0 +1,18 @@
+{
+  "source": "Jason interview excerpt supplied for this private demo",
+  "startSeconds": 256.68,
+  "endSeconds": 399.64,
+  "durationSeconds": 142.95999999999998,
+  "endTimingMethod": "word timestamp estimate of the end of product; manual review pending",
+  "captionStatus": "automatic draft, not manually verified",
+  "clipBytes": 7445053,
+  "silentPortraitDerivative": {
+    "file": "jason-portrait-silent.mp4",
+    "videoStreams": 1,
+    "audioStreams": 0,
+    "videoCodec": "h264",
+    "videoDuration": 142.93333333333334,
+    "videoPayloadHash": "SHA256=61e1ea2fd0be04dc7591fd48b0730269a0f505f186969239dac056d383afd077",
+    "method": "Video stream copied without re-encoding; audio removed."
+  }
+}
